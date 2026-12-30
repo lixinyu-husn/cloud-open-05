@@ -1,0 +1,23 @@
+{
+  "id": "v52-19",
+  "status": "failed",
+  "started_at": "2026-12-30T03:30:58+00:00",
+  "finished_at": "2026-12-30T03:30:58+00:00",
+  "duration_sec": 0.04,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "code"
+    ]
+  },
+  "files": [
+    {
+      "path": "job.py",
+      "bytes": 10864
+    }
+  ],
+  "stdout_tail": "\n[stderr]\nTraceback (most recent call last):\n  File \"/home/runner/work/cloud-open-05/cloud-open-05/results/v52-19/job.py\", line 199, in <module>\n    SPEC = {\"domain\": \"social_reddit_rss\", \"category\": \"text\", \"base\": \"https://www.reddit.com/r/technology/.rss?limit=100\", \"kind\": \"xml_entry\", \"path\": \"\", \"regex\": \"\", \"fields\": {}, \"queries\": [\"tech\"], \"pages\": 1, \"cloud\": true, \"bot\": true, \"prefix\": \"\", \"opts\": {}, \"note\": \"v51 403，改 RSS + 云端出口\"}\n                                                                                                                                                                                                                                   ^^^^\nNameError: name 'true' is not defined. Did you mean: 'True'?\n",
+  "exit_code": 1
+}
