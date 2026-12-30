@@ -1,0 +1,23 @@
+{
+  "id": "v52-49",
+  "status": "failed",
+  "started_at": "2026-12-30T03:32:23+00:00",
+  "finished_at": "2026-12-30T03:32:23+00:00",
+  "duration_sec": 0.06,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "code"
+    ]
+  },
+  "files": [
+    {
+      "path": "job.py",
+      "bytes": 10930
+    }
+  ],
+  "stdout_tail": "\n[stderr]\nTraceback (most recent call last):\n  File \"/home/runner/work/cloud-open-05/cloud-open-05/results/v52-49/job.py\", line 199, in <module>\n    SPEC = {\"domain\": \"software_freebsd\", \"category\": \"software\", \"base\": \"https://www.freshports.org/search.php?query={q}\", \"kind\": \"html_regex\", \"path\": \"\", \"regex\": \"href=\\\"/([a-z0-9-]+/[A-Za-z0-9_.+-]+)\\\"\", \"fields\": {}, \"queries\": [\"ai\", \"python\"], \"pages\": 1, \"cloud\": true, \"bot\": false, \"prefix\": \"https://www.freshports.org/\", \"opts\": {}, \"note\": \"v51 403，云端重试\"}\n                                                                                                                                                                                                                                                                                   ^^^^\nNameError: name 'true' is not defined. Did you mean: 'True'?\n",
+  "exit_code": 1
+}
