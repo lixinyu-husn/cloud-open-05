@@ -6,7 +6,7 @@
  "repo": "lixinyu-husn/cloud-open-05",
  "status": "stage_degraded",
  "source": "cloud",
- "at": "2026-12-30T01:57:48+00:00",
+ "at": "2026-12-30T01:59:19+00:00",
  "runner_os": "macos-latest",
  "triangle_size": 3,
  "guardians_per_project": 60,
@@ -56,26 +56,16 @@
  ],
  "stage_health": {
   "checked": 31,
-  "healthy": 23,
+  "healthy": 25,
   "dead": [
    "CLOUD:always-on-a",
    "CLOUD:always-on-b",
-   "CLOUD:immortality-umbrella",
    "CLOUD:omni-blindspot-conquest-v47",
-   "CLOUD:omni-efficiency-swarm-1000",
    "CLOUD:omni-swarm-1e8",
    "CLOUD:wb-remote-healer",
    "CLOUD:wish-video-immortal"
   ],
-  "repaired": [
-   "CLOUD:always-on-a",
-   "CLOUD:always-on-b",
-   "CLOUD:omni-efficiency-swarm-1000",
-   "CLOUD:omni-swarm-1e8",
-   "CLOUD:wish-video-immortal",
-   null,
-   null
-  ],
+  "repaired": [],
   "stage_kinds": [
    "DISCOVER",
    "SCHEDULE",
@@ -132,8 +122,8 @@
    "name": "AI 24x7 Immortality Umbrella (5m)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": false,
-   "reason": "last_run_failed:failure"
+   "healthy": true,
+   "reason": ""
   },
   {
    "id": "CLOUD:omni-ask-evolve",
@@ -180,8 +170,8 @@
    "name": "AI 24x7 Omni Efficiency Swarm 1000 -> T+1h Fusion",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": false,
-   "reason": "last_run_failed:failure"
+   "healthy": true,
+   "reason": ""
   },
   {
    "id": "CLOUD:omni-hourly-coupling",
@@ -205,7 +195,7 @@
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
    "healthy": false,
-   "reason": "last_run_failed:failure"
+   "reason": "last_run_failed:None"
   },
   {
    "id": "CLOUD:omni-web-video-sweep-v46",
@@ -293,7 +283,7 @@
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
    "healthy": false,
-   "reason": "last_run_failed:cancelled"
+   "reason": "last_run_failed:None"
   },
   {
    "id": "CROSS:wb-token-cloud-probe",
@@ -340,42 +330,22 @@
   {
    "type": "project",
    "id": "CLOUD:always-on-a",
-   "result": "dispatched",
-   "workflow": "always-on-a.yml",
-   "code": 204
+   "result": "cooldown"
   },
   {
    "type": "project",
    "id": "CLOUD:always-on-b",
-   "result": "dispatched",
-   "workflow": "always-on-b.yml",
-   "code": 204
-  },
-  {
-   "type": "project",
-   "id": "CLOUD:immortality-umbrella",
    "result": "cooldown"
   },
   {
    "type": "project",
    "id": "CLOUD:omni-blindspot-conquest-v47",
-   "result": "dispatch_failed",
-   "workflow": "omni-blindspot-conquest-v47.yml",
-   "code": 422
-  },
-  {
-   "type": "project",
-   "id": "CLOUD:omni-efficiency-swarm-1000",
-   "result": "dispatched",
-   "workflow": "omni-efficiency-swarm-1000.yml",
-   "code": 204
+   "result": "cooldown"
   },
   {
    "type": "project",
    "id": "CLOUD:omni-swarm-1e8",
-   "result": "dispatched",
-   "workflow": "omni-swarm-1e8.yml",
-   "code": 204
+   "result": "cooldown"
   },
   {
    "type": "project",
@@ -385,34 +355,22 @@
   {
    "type": "project",
    "id": "CLOUD:wish-video-immortal",
-   "result": "dispatched",
-   "workflow": "wish-video-immortal.yml",
-   "code": 204
+   "result": "cooldown"
   },
   {
    "type": "triad_sibling",
    "target": "A",
-   "result": "repaired",
-   "workflow_rebuilt": false
+   "result": "cooldown"
   },
   {
    "type": "triad_sibling",
    "target": "B",
-   "result": "repaired",
-   "workflow_rebuilt": false
-  },
-  {
-   "type": "triad_sibling",
-   "result": "dispatch_failed",
-   "code": 404
+   "result": "cooldown"
   },
   {
    "type": "cross_triangle",
-   "from": "B05",
    "target": "B15",
-   "result": "dispatch_failed",
-   "workflow_rebuilt": false,
-   "code": 404
+   "result": "cooldown"
   }
  ],
  "isolation": {
