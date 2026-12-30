@@ -1,0 +1,21 @@
+{
+  "key_id": "K23",
+  "generation": 1,
+  "salt": "132c7636fa1dc68547665bc024c3db6a",
+  "owner_name": "mtt",
+  "owner_uid": "79673627-51de-4666-8997-2c2ef3517881",
+  "base_fp": "02a185e24d73",
+  "server_repo": "lixinyu-husn/cloud-open-05",
+  "envelope": "keys/K23-gen1.enc",
+  "cron": "22 */2 * * *",
+  "concurrency_group": "eternal-K23",
+  "triad_group": "T08",
+  "triad_role": "B",
+  "peers": [
+    "K22",
+    "K24",
+    "K49",
+    "K50"
+  ],
+  "credential_status": "pending_relogin"
+}
